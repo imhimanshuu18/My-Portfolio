@@ -52,7 +52,7 @@ const projects = [
   {
     title:"VYRO- Finance Management App",
     slug:"VYRO- Finance Management App",
-    image:"images/projects/vyrocase.jpg",
+    image:"images/projects/vyrocase.png",
     link:"https://www.behance.net/gallery/258960077/VYRO-Finance-Management-App-UIUX-Case-Study",
     category:"Mobile · UI/UX",
     filter:"App UI",
