@@ -50,14 +50,14 @@ const projects = [
   },
 
   {
-    title:"Mobile App UI",
-    slug:"mobile-app-ui",
-    image:"images/projects/mobile-app-ui.jpg",
-    link:"https://www.behance.net/",
+    title:"VYRO- Finance Management App",
+    slug:"VYRO- Finance Management App",
+    image:"images/projects/vyrocase.jpg",
+    link:"https://www.behance.net/gallery/258960077/VYRO-Finance-Management-App-UIUX-Case-Study",
     category:"Mobile · UI/UX",
     filter:"App UI",
-    description:"A clean, intuitive mobile app interface designed in Figma — focused on smooth user flows, clear hierarchy and a modern look.",
-    tags:["UI/UX","Figma","Prototyping"],
+    description:"A modern personal finance management app designed in Figma, helping users track income, manage expenses, monitor upcoming bills, and understand their safe-to-spend balance through a clean and intuitive experience.",
+    tags:["UI/UX Design", "Fintech", "Figma", "User Flow", "Prototyping"],
     gradient:"g5"
   },
 
